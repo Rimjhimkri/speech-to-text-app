@@ -1,0 +1,4 @@
+SpeechRecognition
+PyAudio
+Pillow
+mysql-connector-python
